@@ -1,0 +1,23 @@
+# Dataset directories & large media/archive files
+dataset/
+dataset_by_label/
+dataset_by_KimVu/
+dataset_split/
+frame/
+i/
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.zip
+*.rar
+*.7z
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.idea/
+.vscode/
